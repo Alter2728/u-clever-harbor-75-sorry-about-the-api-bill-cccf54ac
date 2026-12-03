@@ -7,6 +7,7 @@ LINE = "Good news: the refactor works. Bad news: it now costs one month of API b
 
 
 def main() -> None:
+    # A 4 a.m. agent message: one line, at most 140 characters.
     if not 1 <= len(LINE) <= 140 or not LINE.strip() or "\n" in LINE or "\r" in LINE:
         raise ValueError("entry must be one non-blank line of at most 140 characters")
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
